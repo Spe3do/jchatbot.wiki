@@ -1,5 +1,7 @@
 Welcome to the jchatbot wiki!
 
+Initial technology lookup:
+-------------------------------
 Backend:
 - Springboot with Websockets
 - Maven
